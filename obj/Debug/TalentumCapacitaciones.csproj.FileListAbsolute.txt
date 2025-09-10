@@ -1,0 +1,15 @@
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\bin\Debug\GestionDeCapacitacionesCorporativas.exe.config
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\bin\Debug\GestionDeCapacitacionesCorporativas.exe
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\bin\Debug\GestionDeCapacitacionesCorporativas.pdb
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\TalentumCapacitaciones.csproj.AssemblyReference.cache
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\GestionDeCapacitacionesCorporativas.FrmAsistenciaCalificaciones.resources
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\GestionDeCapacitacionesCorporativas.FrmCertificadosHistorial.resources
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\GestionDeCapacitacionesCorporativas.FrmGestionCursos.resources
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\GestionDeCapacitacionesCorporativas.FrmInscripcion.resources
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\GestionDeCapacitacionesCorporativas.FrmLogin.resources
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\GestionDeCapacitacionesCorporativas.FrmMenuPrincipal.resources
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\GestionDeCapacitacionesCorporativas.Properties.Resources.resources
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\TalentumCapacitaciones.csproj.GenerateResource.cache
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\TalentumCapacitaciones.csproj.CoreCompileInputs.cache
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\GestionDeCapacitacionesCorporativas.exe
+C:\Users\guill\Desktop\Facultad\CAI\GestionDeCapacitacionesCorporativas\obj\Debug\GestionDeCapacitacionesCorporativas.pdb
